@@ -1,11 +1,10 @@
+*THIS SECTION IS A WORK IN PROGRESS*
+
 # Zelda-Like Tutorial #1 (Part 1)
 
-[Source tutorial](https://www.youtube.com/watch?v=4CLvL05Av6g&list=PLv0bAfkzWSiY4d_FJlQTlFOZh34nrlJZY)
-
-The above links to a YouTube tutorial for making a Zelda-like game in Godot,
-which inspired this tutorial (but otherwise takes a different approach). You are
-welcome to compare / contrast both tutorials, but ultimately watching the above
-video is not a requirement for following along here.
+```bash
+$ git checkout tutorial1.1
+```
 
 ## Goal
 
