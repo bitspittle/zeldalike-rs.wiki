@@ -55,16 +55,15 @@ click through to [Tutorial 1.1](https://github.com/bitspittle/zeldalike/wiki/Tut
 ### Why Rust?
 
 For the last decade or so, as C++11 and beyond evolved and added really interesting
-concepts to the language (e.g. smart pointers, move semantics), I found myself wishing
-that it could introduce a strict mode that would refuse to compile obsolete concepts.
+concepts to the language (e.g. smart pointers, move semantics, lambdas), I found
+myself wishing that it could introduce a strict mode that would refuse to compile
+obsolete concepts.
 
 But the more I thought about it, the more I realized it could never be drastic
-enough for my tastes - backwards compatibility concerns prevented the new features
-from really spreading their wings and caused some of the new features to adopt
-awkward syntax. Really, I was hungering for a bold new fork of C++, but at
-the same time, I understood that such a decision probably wasn't practical.
-(Python attempted a fork in 2008 and some codebases are still holding back
-on migrating to this day.)
+enough for my tastes. I was hungering for a bold new fork of C++, while at
+the same time understanding that such a decision probably wasn't practical.
+(Python attempted a fork in 2008 and some codebases are still afraid to migrate
+to this day.)
 
 Then I learned about Rust. It embraced everything I thought was innovative about
 modern C++, but with a cleaner syntax and an uncompromising compiler, built from
@@ -87,17 +86,18 @@ in the Rust community.
 * [ggez](https://github.com/ggez/ggez)
 * [Piston](https://github.com/PistonDevelopers/piston)
 
-All three engines are capable, and certainly any will work fine for something
-as simple as a 2D gameboy zelda clone.
+All three engines are capable, and certainly any will work just fine for
+something as minimal as a 2D gameboy zelda-like engine.
 
 **Amethyst** is high level and the most opinionated - a game engine with
 batteries included. In addition to basic engine features, it also
-enforces a particular way to structure your game entities and game
-states. I think their decisions are great, and I ultimately will be
-reinventing those wheels here, but the extra cruft can make it a bit
-more difficult to start for someone new to coding a game in Rust.
+enforces a particular way to structure your game entities, game
+states, and game configurations. I think their decisions are great, and
+I ultimately will be reinventing those wheels here, but the extra cruft
+can make it a bit more difficult to start for someone new to coding a game
+in Rust.
 
-**Piston** is a modular game engine. Everything is broken into tiny pieces
+**Piston** is a modular game engine. Everything is broken into pieces
 that you can reassemble when you decide your dependencies. This amount of
 control is probably great in a professional game, but can be an overwhelming
 amount of detail to consider for someone who doesn't really care if they
