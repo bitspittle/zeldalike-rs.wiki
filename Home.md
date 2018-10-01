@@ -22,34 +22,7 @@ explorations.
 * Rust (1.29 or newer) - [instructions](https://rustup.rs/)
 * SDL - [instructions](https://wiki.libsdl.org/Installation#Installing_SDL)
 
-## Notes
-
-### Repo structure
-
-This repo only has a single (master) branch, where each commit is a tagged
-snapshot of the next step in the tutorial. Therefore, if you want to start
-working on the 7th tutorial, after syncing, you should run
-
-```bash
-$ git checkout tutorial7
-```
-
-where `tutorial7` is a tag attached to the appropriate commit.
-
-*The appropriate checkout statement will be included at the top of each step
-in the tutorial.*
-
-### Code Editing
-
-I will not advocate any particular code editing solution in these tutorials,
-treating that topic as outside the scope of what this is all about.
-
-However, I personally use
-[IntelliJ IDEA](https://www.jetbrains.com/idea/) with the
-[Rust plugin](https://intellij-rust.github.io/), in case you are new to Rust
-coding and are looking for an initial suggestion.
-
-### Technologies
+## Technologies
 
 While the goals of each step in this tutorial will be the same as the
 corresponding step in fornclake's videos, approaches will often differ. What
@@ -66,3 +39,37 @@ This codebase will be built on top of
 
 If you don't know what these are at the moment, that's OK. They will be
 explained later.
+
+## Notes
+
+### Getting started
+
+If you want to jump right into it, you can skip the rest of this overview and
+click through to [Tutorial 1.1](https://github.com/bitspittle/zeldalike/wiki/Tutorial-1.1).
+
+### Repo structure
+
+This repo only has a single (master) branch, where each commit is a tagged
+snapshot of a step in the tutorial. In this way, **master** will be
+up-to-date with the latest tutorial available, while previous tutorials
+can be jumped to by checking out the relevant tag.
+
+For example, if you want to start working on the 2nd tutorial, you should
+run
+
+```bash
+$ git checkout tutorial2
+```
+
+*Note: The appropriate checkout statement will be included at the top of each step
+in the tutorial.*
+
+### Code Editing
+
+I will not advocate any particular code editing solution in these tutorials,
+treating that topic as outside the scope of what this is all about.
+
+However, I personally use
+[IntelliJ IDEA](https://www.jetbrains.com/idea/) with the
+[Rust plugin](https://intellij-rust.github.io/), in case you are new to Rust
+coding and are looking for an initial suggestion.
