@@ -62,8 +62,7 @@ obsolete concepts.
 But the more I thought about it, the more I realized it could never be drastic
 enough for my tastes. I was hungering for a bold new fork of C++, while at
 the same time understanding that such a decision probably wasn't practical.
-(Python attempted a fork in 2008 and some codebases are still afraid to migrate
-to this day.)
+(Ask Python how their fork went back in 2008...)
 
 Then I learned about Rust. It embraced everything I thought was innovative about
 modern C++, but with a cleaner syntax and an uncompromising compiler, built from
