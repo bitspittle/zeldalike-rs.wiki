@@ -59,10 +59,10 @@ approach will be replaced with a pure
 [ECS architectural pattern](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system).
 
 This codebase will be built on top of
-* [ggez](https://github.com/ggez/ggez),
-* [nalgebra](https://github.com/rustsim/nalgebra),
-* [ncollide2d](https://github.com/rustsim/ncollide),
-* [specs](https://github.com/slide-rs/specs).
+* [ggez](https://github.com/ggez/ggez)
+* [nalgebra](https://github.com/rustsim/nalgebra)
+* [ncollide2d](https://github.com/rustsim/ncollide)
+* [specs](https://github.com/slide-rs/specs)
 
 If you don't know what these are at the moment, that's OK. They will be
 explained later.
