@@ -122,6 +122,9 @@ run
 $ git checkout tutorial2
 ```
 
+You can also grab the relevant tutorial snapshot from the
+[Releases](https://github.com/bitspittle/zeldalike/releases) section.
+
 *Note: The appropriate checkout statement will be included at the top of each step
 in the tutorial.*
 
