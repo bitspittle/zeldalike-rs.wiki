@@ -12,7 +12,7 @@ By the end of this first tutorial, we will present a 160x144 game area
 containing a centered pink square, controllable by the keyboard and surrounded
 by a green wall. Collision won't be supported yet.
 
-![Tutorial 1.1 Goal](/assets/1.1/goal.gif)
+![Tutorial 1.1 Goal](https://raw.githubusercontent.com/wiki/bitspittle/zeldalike/assets/1.1/goal.gif)
 
 The work to get this up and running will be significantly more involved than if
 we just used Godot, as we will have to do a bit of architecture setup that you
