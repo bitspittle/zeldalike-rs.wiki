@@ -125,12 +125,12 @@ $ git checkout tutorial2
 *Note: The appropriate checkout statement will be included at the top of each step
 in the tutorial.*
 
-### Code Editing
+### Code Editor
 
 I will not advocate any particular code editing solution in these tutorials,
-treating that topic as outside the scope of what this is all about.
+treating that topic as outside the scope of this series.
 
 However, I personally use
 [IntelliJ IDEA](https://www.jetbrains.com/idea/) with the
 [Rust plugin](https://intellij-rust.github.io/), in case you are new to Rust
-coding and are looking for an initial suggestion.
+development and are looking for an initial suggestion.
