@@ -52,6 +52,62 @@ explained later.
 If you want to jump right into it, you can skip the rest of this overview and
 click through to [Tutorial 1.1](https://github.com/bitspittle/zeldalike/wiki/Tutorial-1.1).
 
+### Why Rust?
+
+For the last decade or so, as C++11 and beyond evolved,
+adding really interesting concepts (e.g. smart pointers, move semantics),
+I found myself wishing that the language could have a strict version that
+would refuse to compile obsolete concepts.
+
+But the more I thought about it, the more I realized it could never be drastic
+enough for my tastes - remaining backwards compatible prevented the new features
+from really spreading their wings. I was hungering for a fork of C++, but at
+the same time, I understood that such a decision probably wasn't practical.
+(Python attempted a fork in 2008 and some codebases are still holding back
+on migrating to this day.)
+
+Then I learned about Rust. It embraced everything I thought was bold about
+modern C++, but with a cleaner syntax built from the ground up.
+
+To be honest, I didn't like it much at first - I kept writing code that the
+borrow checker didn't like, and getting anything more than a toy example to
+compile induced teeth gnashing.
+
+But then, when I finally had a working library, I realized that its structure,
+which Rust not-so-gently guided me toward, was superior to what I would have
+written unaided. I was sold.
+
+### Why ggez?
+
+At the time of writing this, I briefly reviewed three game engines available
+in the Rust community.
+
+* [Amethyst](https://www.amethyst.rs/)
+* [ggez](https://github.com/ggez/ggez)
+* [Piston](https://github.com/PistonDevelopers/piston)
+
+All three engines look capable, and certainly any will work fine for a simple
+2D zelda clone.
+
+**Amethyst** is high level and the most opinionated - a game engine with
+batteries included. In addition to basic engine features, it also
+enforces a particular way to structure your game entities and game
+states. I think their decisions are great, and I ultimately will be
+reinventing those wheels here, but the extra cruft can make it a bit
+more difficult to start for someone new to coding a game in Rust.
+
+**Piston** is a modular game engine. Everything is broken into tiny pieces
+that you can reassemble when you decide your dependencies. This amount of
+control is probably great in a professional game, but can be an overwhelming
+amount of detail to consider for someone who doesn't really care if they
+should be using Glutin, GLFW or SDL2.
+
+**ggez**'s API is the simplest of the bunch. It aims just to abstract a
+couple of lower level concepts (graphics, inputs, audio, files, event loops)
+and leaves any additional decisions to the developer. Their basic traits don't
+introduce lifetimes, which makes them easier to implement and understand. These
+made the library a great foundation for my own tutorials.
+
 ### Repo structure
 
 This repo only has a single (master) branch, where each commit is a tagged
