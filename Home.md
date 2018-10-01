@@ -3,6 +3,11 @@
 A Rust implementation of each of the tutorial steps from
 [fornclake's Godot YouTube series](https://www.youtube.com/playlist?list=PLv0bAfkzWSiY4d_FJlQTlFOZh34nrlJZY).
 
+**Note:** The above video link is provided both as attribution and also so
+anyone can compare / contrast our approaches, but ultimately watching
+fornclake's series is not a requirement for following along here. All tutorials
+in my own series are written as standalone pieces.
+
 ## Goal
 
 My aim is that this tutorial serves (at least) two purposes:
