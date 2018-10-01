@@ -54,28 +54,29 @@ click through to [Tutorial 1.1](https://github.com/bitspittle/zeldalike/wiki/Tut
 
 ### Why Rust?
 
-For the last decade or so, as C++11 and beyond evolved,
-adding really interesting concepts (e.g. smart pointers, move semantics),
-I found myself wishing that the language could have a strict version that
-would refuse to compile obsolete concepts.
+For the last decade or so, as C++11 and beyond evolved and added really interesting
+concepts to the language (e.g. smart pointers, move semantics), I found myself wishing
+that it could introduce a strict mode that would refuse to compile obsolete concepts.
 
 But the more I thought about it, the more I realized it could never be drastic
-enough for my tastes - remaining backwards compatible prevented the new features
-from really spreading their wings. I was hungering for a fork of C++, but at
+enough for my tastes - backwards compatibility concerns prevented the new features
+from really spreading their wings and caused some of the new features to adopt
+awkward syntax. Really, I was hungering for a bold new fork of C++, but at
 the same time, I understood that such a decision probably wasn't practical.
 (Python attempted a fork in 2008 and some codebases are still holding back
 on migrating to this day.)
 
-Then I learned about Rust. It embraced everything I thought was bold about
-modern C++, but with a cleaner syntax built from the ground up.
+Then I learned about Rust. It embraced everything I thought was innovative about
+modern C++, but with a cleaner syntax and an uncompromising compiler, built from
+the ground up.
 
-To be honest, I didn't like it much at first - I kept writing code that the
+To be honest, I didn't like Rust much at first - I kept writing code that the
 borrow checker didn't like, and getting anything more than a toy example to
 compile induced teeth gnashing.
 
 But then, when I finally had a working library, I realized that its structure,
 which Rust not-so-gently guided me toward, was superior to what I would have
-written unaided. I was sold.
+written unaided. Rust made me a better C++ programmer. I was sold.
 
 ### Why ggez?
 
@@ -86,8 +87,8 @@ in the Rust community.
 * [ggez](https://github.com/ggez/ggez)
 * [Piston](https://github.com/PistonDevelopers/piston)
 
-All three engines look capable, and certainly any will work fine for a simple
-2D zelda clone.
+All three engines are capable, and certainly any will work fine for something
+as simple as a 2D gameboy zelda clone.
 
 **Amethyst** is high level and the most opinionated - a game engine with
 batteries included. In addition to basic engine features, it also
@@ -104,9 +105,9 @@ should be using Glutin, GLFW or SDL2.
 
 **ggez**'s API is the simplest of the bunch. It aims just to abstract a
 couple of lower level concepts (graphics, inputs, audio, files, event loops)
-and leaves any additional decisions to the developer. Their basic traits don't
-introduce lifetimes, which makes them easier to implement and understand. These
-made the library a great foundation for my own tutorials.
+and leaves any additional decisions to the developer. The code avoids
+using lifetimes, which makes it easier to work with and understand.
+These decisions made the library a great foundation for my own tutorials.
 
 ### Repo structure
 
