@@ -1,0 +1,1 @@
+Next tutorial: [Tutorial 1.2](https://github.com/bitspittle/zeldalike/wiki/Tutorial-1.2)
